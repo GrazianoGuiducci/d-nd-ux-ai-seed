@@ -62,6 +62,13 @@ one another. For a walkthrough, the actual control and its result must be visibl
 For a conceptual animation, geometry must preserve the source relation. Choose
 cadence from the event and surface rather than stretching an arbitrary runtime.
 
+
+### 30 novembre — conoscibilità del racconto dalla risultante, non dal trattamento
+
+Il riscontro dell'operatore sulla tavola «Lo specchietto» («Se non me l'avessi spiegato non ci sarei mai arrivato») mostra che una sequenza può conservare personaggi, dialoghi e alcuni eventi del trattamento senza rendere conoscibile la relazione che costituisce il soggetto. Il lettore vede una fotografia, tre immagini su uno schermo e una macchina modificata, ma non può ricostruire con sufficiente evidenza la provenienza delle esperienze, il contributo del sistema AI e la formazione del requisito progettuale. La spiegazione testuale successiva non è una qualità della tavola. Il riscontro è dell'operatore, non di un campione di pubblico.
+
+**Partecipazione durante la formazione:** con [Cinematic Screenwriting](https://github.com/GrazianoGuiducci/Editoriali/blob/main/skills/cinematic-screenwriting/SKILL.md) e Montage, comporre ciò che il destinatario può conoscere a ogni passaggio a partire da ciò che è effettivamente percepibile nel medium, non dal trattamento completo che conosce l'autore. Quando il significato dipende da una trasformazione causale, rendere ricostruibili gli antecedenti, il contributo che cambia la situazione e la conseguenza; parole, gesti, oggetti, suono e raccordi possono distribuirsi il significato. L'ellissi lascia inferire una relazione preparata, non supplisce a una relazione assente. Prima della resa, e poi osservando la risultante concreta, ricostruire selettivamente il racconto dalle sole immagini e parole che il pubblico riceve, distinguendo ciò che è mostrato, ciò che è ragionevolmente inferibile e ciò che è conosciuto soltanto per il brief. Se manca la relazione centrale, riformare l'evento o l'articolazione dei quadri con Editoriali/Regia prima di affinare lo stile. Non imporre una didascalia per ogni nesso, un numero di vignette, una spiegazione totale o un revisore separato; ambiguità deliberata, poesia e sorpresa conservano la propria funzione. La lettura dell'autore è una sonda, non una verifica indipendente; le reazioni effettive possono correggerla. Il sapere sulle premesse era già raggiungibile: questa correzione riguarda il suo esercizio nella formazione e nel readback percettivo, non una nuova skill.
+
 ## Execution and alternatives
 
 Provide a compact scene relation only as detailed as the selected executor
